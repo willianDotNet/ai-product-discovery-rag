@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Discovery.Domain/Discovery.Domain.csproj" />
+    <Project Path="src/Discovery.Infrastructure/Discovery.Infrastructure.csproj" />
+    <Project Path="src/Discovery.Api/Discovery.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Discovery.Tests/Discovery.Tests.csproj" />
+  </Folder>
+</Solution>

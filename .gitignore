@@ -1,0 +1,12 @@
+bin/
+obj/
+data/
+node_modules/
+dist/
+.env
+*.user
+*.suo
+.DS_Store
+Library/
+.local/
+TestResults/

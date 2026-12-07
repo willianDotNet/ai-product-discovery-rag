@@ -1,0 +1,44 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: src/Discovery.Api/Dockerfile
+    ports:
+      - "5080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - Discovery__CatalogFilePath=samples/catalog-datasheets.json
+      - Discovery__LocalDocumentStorePath=/tmp/lumina-docstore
+      - Discovery__AzureStorageConnectionString=${Discovery__AzureStorageConnectionString:-}
+      - Discovery__CosmosConnectionString=${Discovery__CosmosConnectionString:-}
+      - Discovery__OpenAiApiKey=${Discovery__OpenAiApiKey:-}
+      - Discovery__AnthropicApiKey=${Discovery__AnthropicApiKey:-}
+      - Discovery__OllamaBaseUrl=${Discovery__OllamaBaseUrl:-}
+      - Discovery__AzureFoundryEndpoint=${Discovery__AzureFoundryEndpoint:-}
+      - Discovery__AzureFoundryApiKey=${Discovery__AzureFoundryApiKey:-}
+      - OTEL_EXPORTER_OTLP_ENDPOINT=${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+
+  web:
+    build:
+      context: src/web
+      dockerfile: Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+    profiles: ["azure-emulators"]
+    ports:
+      - "10000:10000"
+      - "10001:10001"
+      - "10002:10002"
+    command: "azurite-blob --blobHost 0.0.0.0"
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:latest
+    profiles: ["observability"]
+    ports:
+      - "4317:4317"
+      - "4318:4318"

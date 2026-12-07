@@ -1,0 +1,226 @@
+[
+  {
+    "sku": "LUM-MON-4K27",
+    "name": "Monitor Lumina Vision Pro 27\" 4K IPS",
+    "category": "Monitores",
+    "brand": "Lumina",
+    "price": 2899.90,
+    "currency": "BRL",
+    "stockQuantity": 14,
+    "shortSummary": "Monitor 4K UHD IPS de 27 polegadas com USB-C Power Delivery 96W e base ergonômica completa.",
+    "datasheetSections": [
+      {
+        "title": "Painel e Conectividade",
+        "content": "Painel IPS antirreflexo de 27 polegadas com resolução 3840x2160 (4K UHD) a 60Hz, cobertura 99% sRGB, brilho de 400 nits e contraste 1200:1. Possui porta USB-C com Power Delivery de 96W (vídeo + dados + carregamento), 2x HDMI 2.1, 1x DisplayPort 1.4 e hub com 3 portas USB-A 3.2."
+      },
+      {
+        "title": "Ergonomia para Home Office",
+        "content": "Base ergonômica com ajuste de altura de 130 mm, inclinação de -5 a +20 graus, rotação lateral de 45 graus e pivô de 90 graus para uso vertical. Compatível com padrão VESA 100x100 mm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O cabo USB-C carrega notebook enquanto transmite vídeo 4K?",
+        "answer": "Sim. A porta USB-C entrega até 96W via Power Delivery e transmite vídeo 4K a 60Hz simultaneamente por um único cabo incluso na caixa."
+      },
+      {
+        "question": "Ele possui alto-falantes embutidos?",
+        "answer": "Não possui alto-falantes internos, mas conta com saída P2 de áudio 3,5 mm para caixas de som ou fones com fio."
+      }
+    ],
+    "updatedAtUtc": "2026-12-01T10:00:00Z"
+  },
+  {
+    "sku": "LUM-KEY-SIL75",
+    "name": "Teclado Mecânico Lumina Tactile Quiet 75%",
+    "category": "Periféricos",
+    "brand": "Lumina",
+    "price": 649.00,
+    "currency": "BRL",
+    "stockQuantity": 28,
+    "shortSummary": "Teclado mecânico compacto 75% silencioso, tri-mode sem fio, compatível com Mac e Windows.",
+    "datasheetSections": [
+      {
+        "title": "Switches e Acústica",
+        "content": "Layout compacto 75% (84 teclas ABNT2) com switches lineares silenciosos Lumina Whisper pré-lubrificados de fábrica e duas camadas de espuma acústica em silicone para reduzir ruído em escritórios e chamadas."
+      },
+      {
+        "title": "Conectividade e Bateria",
+        "content": "Conexão tri-mode via Bluetooth 5.3 (até 3 dispositivos), receptor USB 2.4 GHz de baixa latência e cabo USB-C removível. Chave seletora dedicada para Mac e Windows com keycaps extras para macOS. Bateria recarregável de 4000 mAh com autonomia de até 160 horas sem RGB."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Funciona nativamente em MacBook e PC Windows?",
+        "answer": "Sim, basta alternar a chave física lateral entre Mac e Windows e o mapeamento Command/Option ou Alt/Win muda automaticamente."
+      },
+      {
+        "question": "Os switches são hot-swappable?",
+        "answer": "Sim, o PCB suporta troca rápida (hot-swap) de switches mecânicos de 3 e 5 pinos sem necessidade de solda."
+      }
+    ],
+    "updatedAtUtc": "2026-12-01T10:00:00Z"
+  },
+  {
+    "sku": "LUM-AUD-ANC500",
+    "name": "Headset Lumina Studio ANC 500",
+    "category": "Áudio",
+    "brand": "Lumina",
+    "price": 989.50,
+    "currency": "BRL",
+    "stockQuantity": 9,
+    "shortSummary": "Fone Bluetooth over-ear com cancelamento de ruído ativo híbrido e microfone otimizado para reuniões.",
+    "datasheetSections": [
+      {
+        "title": "Áudio e Cancelamento de Ruído",
+        "content": "Cancelamento de ruído ativo (ANC) híbrido de até 42 dB com modo transparência, drivers dinâmicos de 40 mm e 4 microfones com beamforming para voz nítida em chamadas no Microsoft Teams, Google Meet e Zoom."
+      },
+      {
+        "title": "Bateria e Conexões",
+        "content": "Bateria com autonomia de até 45 horas sem ANC ou 36 horas com ANC ligado. Carregamento rápido via USB-C (10 minutos garantem 5 horas de uso). Bluetooth 5.3 multiponto para conectar celular e notebook ao mesmo tempo, além de entrada auxiliar P2."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Posso usar conectado ao notebook e ao celular simultaneamente?",
+        "answer": "Sim, o Bluetooth multiponto mantém dois dispositivos pareados e alterna automaticamente quando entra uma chamada no Teams ou no telefone."
+      }
+    ],
+    "updatedAtUtc": "2026-12-01T10:00:00Z"
+  },
+  {
+    "sku": "LUM-CHR-MESH2",
+    "name": "Cadeira Ergonômica Lumina SpineMesh Air",
+    "category": "Mobiliário",
+    "brand": "Lumina",
+    "price": 1799.00,
+    "currency": "BRL",
+    "stockQuantity": 5,
+    "shortSummary": "Cadeira ergonômica em tela mesh respirável com apoio lombar dinâmico e certificação BIFMA.",
+    "datasheetSections": [
+      {
+        "title": "Estrutura e Ergonomia",
+        "content": "Encosto e assento em tela mesh respirável de alta tensão, apoio lombar bipartido ajustável em altura e profundidade, braços 4D macios e encosto de cabeça regulável. Suporta até 130 kg com pistão classe 4 certificado."
+      },
+      {
+        "title": "Mecanismo e Garantia",
+        "content": "Mecanismo sincronizado com trava de reclinação em 4 ângulos (95 a 130 graus) e ajuste de profundidade do assento. Base em alumínio fundido com rodízios em PU antirrisco de 65 mm. Garantia estrutural de 5 anos."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "A cadeira risca piso de madeira ou vinílico?",
+        "answer": "Não, ela acompanha rodízios revestidos em poliuretano (PU) desenvolvidos para pisos de madeira, laminados e porcelanato."
+      }
+    ],
+    "updatedAtUtc": "2026-12-01T10:00:00Z"
+  },
+  {
+    "sku": "LUM-LMP-BAR1",
+    "name": "Luminária LightBar Lumina Halo USB-C",
+    "category": "Iluminação",
+    "brand": "Lumina",
+    "price": 329.90,
+    "currency": "BRL",
+    "stockQuantity": 34,
+    "shortSummary": "Luminária assimétrica para topo de monitor sem reflexo na tela e controle de temperatura de cor.",
+    "datasheetSections": [
+      {
+        "title": "Óptica Assimétrica e Iluminação",
+        "content": "Luminária de mesa para fixação no topo do monitor com óptica assimétrica que ilumina apenas o teclado e a mesa, evitando reflexo direto na tela. Índice de reprodução de cor CRI > 95 e ausência de cintilação (flicker-free)."
+      },
+      {
+        "title": "Controles e Alimentação",
+        "content": "Ajuste contínuo de temperatura de cor de 2700K (luz quente) a 6500K (luz fria) e dimmer de brilho por dial sem fio recarregável. Alimentação via cabo USB-C 5V/1A."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Serve em monitores curvos ou ultrafinos?",
+        "answer": "O contrapeso ajustável encaixa em monitores planos ou levemente curvos com espessura entre 6 mm e 45 mm."
+      }
+    ],
+    "updatedAtUtc": "2026-12-01T10:00:00Z"
+  },
+  {
+    "sku": "LUM-DCK-PRO12",
+    "name": "Dock Station Lumina USB-C Pro 12-em-1",
+    "category": "Conectividade",
+    "brand": "Lumina",
+    "price": 849.00,
+    "currency": "BRL",
+    "stockQuantity": 0,
+    "shortSummary": "Dock station 12-em-1 com suporte a dois monitores 4K 60Hz, Ethernet Gigabit e passthrough 100W.",
+    "datasheetSections": [
+      {
+        "title": "Portas de Vídeo e Rede",
+        "content": "Dock station USB-C / Thunderbolt compatível com Windows e macOS via DisplayLink + MST. Suporta dois monitores 4K a 60Hz simultâneos (2x HDMI 2.0 + 1x DisplayPort 1.4), porta Ethernet RJ-45 Gigabit 1000 Mbps e leitor de cartões SD/microSD UHS-I."
+      },
+      {
+        "title": "Energia e Periféricos",
+        "content": "Entrega até 85W de carregamento passthrough para o notebook (requer fonte USB-C PD 100W), além de 3x USB-A 3.2 (10 Gbps), 1x USB-C dados e conector P2 combo áudio/microfone."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Funciona com dois monitores 4K estendidos em MacBook M1/M2/M3?",
+        "answer": "Sim, quando usado com o driver DisplayLink gratuito instalado, permite dois displays 4K@60Hz estendidos independentes mesmo em MacBooks base."
+      }
+    ],
+    "updatedAtUtc": "2026-12-01T10:00:00Z"
+  },
+  {
+    "sku": "LUM-CAM-4KHDR",
+    "name": "Webcam Lumina Clarity 4K HDR",
+    "category": "Periféricos",
+    "brand": "Lumina",
+    "price": 579.00,
+    "currency": "BRL",
+    "stockQuantity": 17,
+    "shortSummary": "Webcam 4K 30fps / 1080p 60fps com sensor Sony Starvis, foco automático PDAF e tampa de privacidade.",
+    "datasheetSections": [
+      {
+        "title": "Sensor Óptico e Vídeo",
+        "content": "Sensor CMOS de 8.3 MP com captura em 4K a 30fps ou Full HD 1080p a 60fps, HDR automático para ambientes com pouca luz e foco automático por detecção de fase (PDAF). Campo de visão ajustável por software (65°, 78° ou 90°)."
+      },
+      {
+        "title": "Áudio e Privacidade",
+        "content": "Dois microfones omnidirecionais com redução de ruído ambiente, tampa física deslizante de privacidade integrada e conexão USB-C plug-and-play sem driver obrigatório."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "É compatível com Windows Hello?",
+        "answer": "Não possui sensor infravermelho (IR) para login biométrico Windows Hello; o foco dela é qualidade de imagem 4K HDR em videoconferências."
+      }
+    ],
+    "updatedAtUtc": "2026-12-01T10:00:00Z"
+  },
+  {
+    "sku": "LUM-MOU-VERT",
+    "name": "Mouse Vertical Ergonômico Lumina Flow Pro",
+    "category": "Periféricos",
+    "brand": "Lumina",
+    "price": 349.00,
+    "currency": "BRL",
+    "stockQuantity": 21,
+    "shortSummary": "Mouse vertical de 57 graus com cliques silenciosos, 4000 DPI e conexão Bluetooth + USB-C.",
+    "datasheetSections": [
+      {
+        "title": "Design Ergonômico e Sensor",
+        "content": "Ângulo vertical de 57 graus que reduz torção do antebraço, sensor óptico de precisão até 4000 DPI com 4 níveis ajustáveis, 6 botões programáveis e switches de clique silencioso."
+      },
+      {
+        "title": "Bateria e Pareamento",
+        "content": "Pareamento com até 3 dispositivos (Bluetooth 5.2 + dongle USB 2.4 GHz). Bateria interna recarregável via USB-C com autonomia estimada de 70 dias por carga."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "É indicado para mãos pequenas ou médias?",
+        "answer": "Sim, o corpo esculpido atende confortavelmente mãos de tamanho pequeno a médio-grande (17 cm a 20 cm)."
+      }
+    ],
+    "updatedAtUtc": "2026-12-01T10:00:00Z"
+  }
+]
